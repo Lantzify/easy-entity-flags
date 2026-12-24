@@ -15,7 +15,7 @@
 				<Title>Easy Entity Flags</Title>
 				<Authors>Lantzify</Authors>
 				<Owners>Lantzify</Owners>
-				<PackageIconUrl></PackageIconUrl>
+				<PackageIcon>logo.png</PackageIcon>
 				<PackageLicenseExpression>MIT</PackageLicenseExpression>
 				<PackageProjectUrl>https://github.com/Lantzify/easy-entity-flags </PackageProjectUrl>
 				<PackageTags>Umbraco umbraco-marketplace</PackageTags>
@@ -33,6 +33,10 @@
 		
 		<ItemGroup>
 				<None Include="..\..\umbraco-marketplace-readme.md" Pack="true" PackagePath="\" />
+				<None Include="..\..\assets\logo.png">
+						<Pack>True</Pack>
+						<PackagePath></PackagePath>
+				</None>
 		</ItemGroup>
 
 		<Target Name="GenerateSchema" BeforeTargets="BeforeBuild" Condition="'$(Configuration)' == 'Release'">
